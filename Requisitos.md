@@ -2,13 +2,13 @@
 1. Concessão de Crédito
 
 ### Épicos
-1.1. Análise de documentação
+1. Análise de documentação
 
 #### Features
-1.1.1. Enviar documentação
-1.1.2. Disparar email resposta
-1.1.3. Acompanhar status
-1.1.4. Disponibilizar resultado
+1.1.1. Enviar documentação <br>
+1.1.2. Disparar email resposta <br>
+1.1.3. Acompanhar status <br>
+1.1.4. Disponibilizar resultado <br>
 
 #### Stories
 1. (1.1.1.) _Como_ USUÁRIO _quero_ enviar documentação _para_ que seja avaliada
